@@ -1,4 +1,5 @@
 ## 3.6.0 In Progress
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([MODNOTIFY-160](https://folio-org.atlassian.net/browse/MODNOTIFY-160))
 * Use GitHub Workflows for Maven ([MODNOTIFY-154](https://folio-org.atlassian.net/browse/MODNOTIFY-154))
 * Support version `2.0` of interface `mod-event` ([MODEVENTC-77](https://folio-org.atlassian.net/browse/MODEVENTC-77))
 * Validate sms template formats ([MODNOTIFY-161](https://folio-org.atlassian.net/browse/MODNOTIFY-161))
